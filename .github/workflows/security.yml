@@ -22,6 +22,22 @@ on:
       - "**/*compose*.y*ml"
       - ".github/workflows/**"
   pull_request:
+    paths:
+      - "**/requirements*.txt"
+      - "**/pyproject.toml"
+      - "**/poetry.lock"
+      - "**/uv.lock"
+      - "**/Pipfile.lock"
+      - "**/package.json"
+      - "**/package-lock.json"
+      - "**/yarn.lock"
+      - "**/pnpm-lock.yaml"
+      - "**/*.csproj"
+      - "**/packages.lock.json"
+      - "**/packages.config"
+      - "**/Dockerfile*"
+      - "**/*compose*.y*ml"
+      - ".github/workflows/**"
   workflow_dispatch:
 
 permissions:
